@@ -1,0 +1,57 @@
+.all-articale {
+  border-radius: 20px;
+  border: none;
+  background-color: transparent;
+  padding-inline: 20px;
+  padding-block: 12px;
+  color: #f97316;
+  transition: all 0.3s;
+}
+.all-articale:hover {
+  transform: translateY(-0.1875rem);
+}
+.fa-arrow-left {
+  transition: all 0.3s;
+}
+.all-articale:hover .fa-arrow-left {
+  transform: translateX(-5px);
+}
+.navigation {
+  transition: all 0.4s;
+}
+.card:hover .navigation {
+  color: #f97316;
+}
+.profile .img {
+  width: 45px;
+  height: 45px;
+  object-fit: cover;
+}
+.card-img-top {
+  transition: transform 1s;
+}
+.card {
+  overflow: hidden;
+  --bs-card-cap-padding-y: 0rem;
+  background-color: #161616;
+  transition: all 0.4s;
+  --bs-card-border-radius: 25px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.2);
+}
+.overlay {
+  position: absolute;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 10%, transparent 50%);
+  inset: 0;
+  transform: translateY(100px);
+  transition: all 0.4s;
+}
+.card:hover .overlay {
+  transform: translateY(0px);
+}

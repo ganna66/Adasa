@@ -1,0 +1,56 @@
+.h2-font {
+  font-size: 60px;
+}
+.all-btn {
+  background: linear-gradient(to right, #ff6600, #e64a02);
+  border-radius: 20px;
+  border: none;
+  padding-inline: 20px;
+  padding-block: 12px;
+  color: white;
+  transition: all 0.3s;
+}
+.all-btn:hover {
+  transform: translateY(-0.1875rem);
+}
+.fa-angle-left {
+  transition: all 0.3s;
+}
+.all-btn:hover .fa-angle-left {
+  transform: translateX(-5px);
+}
+.special-span {
+  color: #ff6600;
+  border: 1px solid #ff6600;
+  background-color: rgba(255, 102, 0, 0.2);
+}
+.card {
+  --bs-card-cap-padding-y: 0rem;
+  background-color: #161616;
+  transition: all 0.2s;
+  --bs-card-border-radius: 20px;
+}
+.card-title {
+  transition: all 0.2s;
+  color: white;
+}
+.card:hover {
+  border: 1px solid rgba(255, 102, 0, 0.2);
+}
+
+.card:hover .card-title {
+  color: #e64a02;
+}
+.dark-orange:hover span {
+  transform: scale(2);
+}
+.momayaz {
+  padding-inline: 10px;
+  padding-block: 3px;
+  border-radius: 15px;
+  background: linear-gradient(to right, #ff6f00, #f2ac00);
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 555;
+}

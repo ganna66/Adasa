@@ -1,0 +1,39 @@
+#policy {
+  padding-block: 100px;
+  background-color: #111111;
+}
+.policy-h4::before {
+  content: "";
+  width: 5px;
+  height: 33px;
+  background: linear-gradient(to top, #ff6900, #f4a800);
+  position: absolute;
+  top: 10px;
+  left: -15px;
+  border-radius: 10px;
+}
+.policy-h4::after {
+  content: "";
+  width: 5px;
+  height: 33px;
+  background: linear-gradient(to top, #ff6900, #f4a800);
+  position: absolute;
+  top: 10px;
+  right: -15px;
+  border-radius: 10px;
+}
+.box {
+  border: 1px solid rgba(225, 225, 225, 0.7);
+  transition: all 0.3s;
+}
+.box:hover {
+  background-color: rgba(255, 105, 0, 0.2);
+  border: 1px solid #ff6900;
+}
+.box p {
+  color: white;
+  transition: all 0.3s;
+}
+.box:hover p {
+  color: #ff6900;
+}

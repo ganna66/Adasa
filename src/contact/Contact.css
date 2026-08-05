@@ -1,0 +1,66 @@
+.contact-cta {
+  background: linear-gradient(to bottom, #ff5a00, #ff9d00);
+  padding: 80px 20px;
+  color: #fff;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.cta-box h2 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.cta-text {
+  max-width: 700px;
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.cta-box .btn {
+  min-width: 180px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.cta-box .btn-dark {
+  background: #000;
+  border: none;
+}
+
+.cta-box .btn-dark:hover {
+  background: #1a1a1a;
+  transform: translateY(-2px);
+}
+
+.cta-box .btn-outline-light {
+  border: 2px solid rgba(255, 255, 255, 0.7);
+}
+
+.cta-box .btn-outline-light:hover {
+  background: #fff;
+  color: #ff6a00;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .cta-box {
+    padding: 60px 20px;
+  }
+
+  .cta-box h2 {
+    font-size: 2rem;
+  }
+
+  .cta-text {
+    font-size: 1rem;
+  }
+
+  .cta-box .btn {
+    width: 100%;
+  }
+}

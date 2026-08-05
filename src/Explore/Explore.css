@@ -1,0 +1,54 @@
+#explore {
+  background-color: #111111;
+  padding-block: 100px;
+  border-block: 1px solid rgba(255, 255, 255, 0.1s);
+}
+.explore-h2 {
+  font-size: 60px;
+  line-height: 72px;
+  color: white;
+}
+.icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-block: 10px;
+  padding-inline: 7px;
+  background-color: rgba(248, 158, 41, 0.3);
+  color: #ff7400;
+  width: fit-content;
+  border: 0.5px solid chocolate;
+  transition: all 0.5s;
+}
+.small-card {
+  background-color: #222222;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 20px;
+  transition: all 0.7s;
+}
+.small-card:hover .icon {
+  color: white;
+  background-color: rgb(251, 172, 51);
+}
+.small-card:hover {
+  background: linear-gradient(to bottom right, #ff7000, #f2ac00);
+  transform: translateY(-5px);
+}
+.small-card span {
+  color: #686868;
+}
+.small-card:hover span {
+  color: white;
+}
+.arrow {
+  position: absolute;
+  top: 50px;
+  left: 20px;
+  transition: all 0.9s;
+  display: none;
+  color: #ffb36c;
+}
+
+.small-card:hover .arrow {
+  display: block;
+}

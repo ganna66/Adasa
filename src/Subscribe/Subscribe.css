@@ -1,0 +1,57 @@
+#subscribe {
+  padding-block: 100px;
+  position: relative;
+  background-color: #0a0a0a;
+  overflow: hidden;
+}
+/* #subscribe::before {
+  content: "";
+  width: 40%;
+  height: 40%;
+  background: radial-gradient(circle, rgba(247, 87, 0, 1) 0%, transparent 90%);
+  position: absolute;
+  top: 0;
+  left: 38%;
+} */
+.sub-div {
+  background-color: rgb(17, 17, 17);
+  border: 0.2px solid rgba(255, 255, 255, 0.2);
+}
+.text-warning-sub {
+  background: linear-gradient(
+    90deg,
+    rgba(247, 87, 0, 1) 0%,
+    rgba(242, 195, 107, 1) 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.email-icon {
+  background-color: #f85200;
+  width: fit-content;
+}
+.form-sub {
+  background-color: aqua;
+}
+.sub-button a {
+  text-decoration: none;
+  color: inherit;
+}
+.sub-button {
+  background-color: #f85200;
+  width: 100%;
+  color: white;
+}
+.sub-button:hover {
+  background-color: #d14702;
+}
+.images img {
+  width: 25px;
+}
+input::placeholder {
+  color: rgb(116, 116, 116);
+  font-size: 16px;
+  padding-inline: 10px;
+  opacity: 1;
+}
