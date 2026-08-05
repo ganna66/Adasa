@@ -38,7 +38,7 @@ function Navbar() {
               <ul className="navbar-nav align-items-center justify-content-center p-2  mb-2 mb-lg-0 ">
                 <li className="nav-item ">
                   <NavLink
-                    className="nav-link fw-semibold  "
+                    className="nav-link fw-semibold"
                     aria-current="page"
                     to="/home"
                   >
